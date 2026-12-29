@@ -1,8 +1,8 @@
 name: Antigravity CLI
 description: Run Google Antigravity CLI in Home Assistant to edit automations and manage your configuration
-version: "0.1.3"
+version: "0.1.4"
 slug: antigravity
-url: https://github.com/nanamitm/robsonfelix-hass-addons
+url: https://github.com/nanaka5437/robsonfelix-hass-addons
 arch:
   - amd64
   - aarch64

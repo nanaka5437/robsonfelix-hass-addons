@@ -3,7 +3,7 @@ FROM ${BUILD_FROM}
 
 LABEL org.opencontainers.image.title="Antigravity CLI for Home Assistant"
 LABEL org.opencontainers.image.description="Google Antigravity CLI with web terminal and Home Assistant MCP"
-LABEL org.opencontainers.image.source="https://github.com/nanamitm/robsonfelix-hass-addons"
+LABEL org.opencontainers.image.source="https://github.com/nanaka5437/robsonfelix-hass-addons"
 LABEL org.opencontainers.image.licenses="MIT"
 
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 TERM=xterm-256color SHELL=/bin/bash

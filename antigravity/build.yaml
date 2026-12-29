@@ -4,5 +4,5 @@ build_from:
 labels:
   org.opencontainers.image.title: "Antigravity CLI for Home Assistant"
   org.opencontainers.image.description: "Google Antigravity CLI with web terminal and Home Assistant MCP"
-  org.opencontainers.image.source: "https://github.com/nanamitm/robsonfelix-hass-addons"
+  org.opencontainers.image.source: "https://github.com/nanaka5437/robsonfelix-hass-addons"
   org.opencontainers.image.licenses: "MIT"

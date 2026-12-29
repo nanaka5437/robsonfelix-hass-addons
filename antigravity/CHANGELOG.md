@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4] - 2026-12-29
+
+### Fixed
+- Move the default tmux configuration to `/etc/tmux.conf` so it is loaded even with `HOME=/homeassistant/.antigravity` while still allowing user overrides in `~/.tmux.conf`.
+
+### Changed
+- Update repository source URL metadata to `nanaka5437/robsonfelix-hass-addons`.
+
 ## [0.1.3] - 2026-12-29
 
 ### Changed
