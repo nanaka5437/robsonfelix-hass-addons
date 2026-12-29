@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.4.4] - 2026-12-29
+
+### Changed
+- Update repository URL, container source metadata, and maintainer label to `nanaka5437`.
+
 ## [1.4.3] - 2026-12-10
 
 ### Fixed

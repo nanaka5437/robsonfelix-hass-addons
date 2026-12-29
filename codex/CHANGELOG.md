@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.2.17] - 2026-12-29
+
+### Changed
+- Update repository URL and container source metadata to `nanaka5437/robsonfelix-hass-addons`.
+
 ## [0.2.16] - 2026-12-10
 
 ### Fixed

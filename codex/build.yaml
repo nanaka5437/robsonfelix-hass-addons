@@ -4,5 +4,5 @@ build_from:
 labels:
   org.opencontainers.image.title: "Codex for Home Assistant"
   org.opencontainers.image.description: "OpenAI Codex CLI with web terminal and HA integration"
-  org.opencontainers.image.source: "https://github.com/nanamitm/robsonfelix-hass-addons"
+  org.opencontainers.image.source: "https://github.com/nanaka5437/robsonfelix-hass-addons"
   org.opencontainers.image.licenses: "MIT"

@@ -29,10 +29,10 @@ RUN npm install -g corepack@0.35.0 && corepack enable && \
 FROM ${BUILD_FROM}
 
 # Labels
-LABEL maintainer="nanamitm"
+LABEL maintainer="nanaka5437"
 LABEL org.opencontainers.image.title="Claude Code for Home Assistant"
 LABEL org.opencontainers.image.description="Claude Code CLI with web terminal and HA integration"
-LABEL org.opencontainers.image.source="https://github.com/nanamitm/robsonfelix-hass-addons"
+LABEL org.opencontainers.image.source="https://github.com/nanaka5437/robsonfelix-hass-addons"
 LABEL org.opencontainers.image.licenses="MIT"
 
 # Environment setup

@@ -31,7 +31,7 @@ FROM ${BUILD_FROM}
 # Labels
 LABEL org.opencontainers.image.title="Codex for Home Assistant"
 LABEL org.opencontainers.image.description="OpenAI Codex CLI with web terminal and HA integration"
-LABEL org.opencontainers.image.source="https://github.com/nanamitm/robsonfelix-hass-addons"
+LABEL org.opencontainers.image.source="https://github.com/nanaka5437/robsonfelix-hass-addons"
 LABEL org.opencontainers.image.licenses="MIT"
 
 # Environment setup

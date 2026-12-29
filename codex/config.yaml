@@ -1,8 +1,8 @@
 name: Codex
 description: Run OpenAI Codex CLI inside Home Assistant to create automations, debug issues, and manage your smart home configuration
-version: "0.2.16"
+version: "0.2.17"
 slug: codex
-url: https://github.com/nanamitm/robsonfelix-hass-addons
+url: https://github.com/nanaka5437/robsonfelix-hass-addons
 # Codex publishes Linux binaries for x86_64 and aarch64 musl only.
 arch:
   - amd64
