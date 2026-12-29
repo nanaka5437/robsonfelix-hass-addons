@@ -8,9 +8,28 @@ LABEL org.opencontainers.image.licenses="MIT"
 
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 TERM=xterm-256color SHELL=/bin/bash
 
-RUN apk add --no-cache \
-    bash ca-certificates coreutils curl git jq ncurses nodejs openssh-client \
-    ripgrep tmux vim nano && update-ca-certificates
+RUN apt-get update && \
+    DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+        bash \
+        ca-certificates \
+        coreutils \
+        curl \
+        git \
+        jq \
+        libstdc++6 \
+        nano \
+        ncurses-bin \
+        ncurses-term \
+        nodejs \
+        openssh-client \
+        procps \
+        python3 \
+        python3-pip \
+        ripgrep \
+        tmux \
+        vim && \
+    rm -rf /var/lib/apt/lists/* && \
+    update-ca-certificates
 
 ARG BUILD_ARCH
 RUN case "${BUILD_ARCH}" in \

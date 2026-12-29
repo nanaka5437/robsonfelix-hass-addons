@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.3] - 2026-12-29
+
+### Changed
+- Migrate the add-on base image from Alpine (musl) to Debian Trixie (glibc) so Antigravity CLI installation and `agy update` use the supported official Linux (glibc) release manifest.
+
 ## [0.1.2] - 2026-12-10
 
 ### Added

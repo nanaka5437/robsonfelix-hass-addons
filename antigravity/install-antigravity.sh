@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Install the official musl build from Google's release manifest. Keep the
+# Install the official Linux (glibc) build from Google's release manifest. Keep the
 # previous executable until its replacement passes the checksum and smoke test.
 set -euo pipefail
 
@@ -9,7 +9,7 @@ case "${1:-$(uname -m)}" in
     *) echo '[ERROR] Unsupported CPU architecture' >&2; exit 1 ;;
 esac
 
-manifest_url="https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/linux_${arch}_musl.json"
+manifest_url="https://antigravity-cli-auto-updater-974169037036.us-central1.run.app/manifests/linux_${arch}.json"
 manifest=$(curl -fsSL --retry 5 --retry-delay 2 "$manifest_url")
 version=$(jq -er '.version' <<< "$manifest")
 url=$(jq -er '.url' <<< "$manifest")
