@@ -12,7 +12,7 @@ FONT_SIZE=$(opt '.terminal_font_size // 14')
 THEME=$(opt '.terminal_theme // "dark"')
 WORKDIR=$(opt '.working_directory // "/homeassistant"')
 SESSION_PERSIST=$(opt 'if .session_persistence == null then true else .session_persistence end')
-AUTO_UPDATE=$(opt '.auto_update_antigravity // false')
+AUTO_UPDATE=$(opt 'if .auto_update_antigravity == null then true else .auto_update_antigravity end')
 USAGE_SENSORS=$(opt 'if .usage_sensors == null then true else .usage_sensors end')
 USAGE_POLL=$(opt '.usage_poll_seconds // 300')
 

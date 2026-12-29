@@ -42,7 +42,7 @@ before restarting Home Assistant after a configuration change.
 | `terminal_theme` | `dark` | Web terminal colors |
 | `working_directory` | `/homeassistant` | Initial terminal directory |
 | `session_persistence` | `true` | Keep the terminal session in tmux across browser reconnects |
-| `auto_update_antigravity` | `false` | Check Google's release manifest and update the CLI on add-on startup |
+| `auto_update_antigravity` | `true` | Check Google's release manifest and update the CLI on add-on startup |
 | `usage_sensors` | `true` | Publish model quota sensors through MQTT Discovery |
 | `usage_poll_seconds` | `300` | Seconds between quota checks |
 
@@ -50,6 +50,8 @@ The add-on installs Google's official Linux (glibc) build from the release
 manifest. An update verifies the published SHA-512 checksum and starts the new
 binary before replacing the old one. This option controls the add-on's startup
 check; Antigravity CLI may also update itself during normal use.
+Existing installations that saved this option as `false` keep that setting;
+enable it in the add-on configuration to update on startup.
 
 ## Usage and quota sensors
 

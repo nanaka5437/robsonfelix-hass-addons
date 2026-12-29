@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.5] - 2026-12-29
+
+### Changed
+- Enable Antigravity CLI updates on add-on startup by default. Existing saved settings are preserved.
+
 ## [0.1.4] - 2026-12-29
 
 ### Fixed
